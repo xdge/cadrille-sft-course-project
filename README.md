@@ -2,11 +2,6 @@
 
 **Course report title:** *Parametric CAD Reconstruction Driven by Point Clouds and Multi-View Images: Reproduction and Extension Experiments of Cadrille*
 
-**Author:** Ge Xiaodong, Fudan University
-
-**Code repository:** after uploading this folder to GitHub, replace this line with the final URL, for example:
-`https://github.com/xdge1996/cadrille-sft-course-reproduction`.
-
 This repository is a cleaned course-reproduction project extracted from a larger point-cloud/image/mesh fusion research codebase. It keeps only the code paths needed by the course paper:
 
 1. Cadrille supervised fine-tuning (SFT) reproduction;
@@ -15,7 +10,6 @@ This repository is a cleaned course-reproduction project extracted from a larger
 4. anti-aliased PyTorch3D multi-view image cache;
 5. DeepCAD and Fusion360 inference/evaluation.
 
-It intentionally does **not** include the later research tracks on mesh-native input, view-painting, geometry-aware fusion, or online RL fine-tuning, because those experiments are outside the scope of the submitted course report.
 
 ---
 
