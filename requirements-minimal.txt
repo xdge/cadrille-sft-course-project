@@ -1,0 +1,17 @@
+# Core deep learning stack. Install the torch build matching your CUDA version first if needed.
+torch
+transformers>=4.50.0
+accelerate
+qwen-vl-utils
+pillow
+numpy
+scipy
+scikit-image
+tqdm
+trimesh
+open3d
+cadquery
+manifold3d
+safetensors
+# PyTorch3D is version/CUDA specific; install following official instructions:
+# https://github.com/facebookresearch/pytorch3d/blob/main/INSTALL.md

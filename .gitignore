@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Data and caches
+data/CAD-Recode/
+data/DeepCAD/
+data/Fusion360/
+data/cache/
+image_cache/
+point_cache/
+*.npy
+*.npz
+*.pkl
+
+# Training outputs
+outputs/
+checkpoints/
+logs/
+wandb/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# System
+.DS_Store
